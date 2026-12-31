@@ -1,0 +1,36 @@
+{
+    "version": "0.2.0",
+    "description": "Manage your shell aliases from one place, in bash, zsh, fish and PowerShell",
+    "homepage": "https://github.com/zedforge/aka",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/zedforge/aka/releases/download/v0.2.0/aka-v0.2.0-x86_64-pc-windows-msvc.zip",
+            "hash": "624d3fdc7d3e029ec00f0d47c73aba97397e0ba054ac635126e74ce9c994a849",
+            "extract_dir": "aka-v0.2.0-x86_64-pc-windows-msvc"
+        },
+        "arm64": {
+            "url": "https://github.com/zedforge/aka/releases/download/v0.2.0/aka-v0.2.0-aarch64-pc-windows-msvc.zip",
+            "hash": "374f9b6a39edce1bda52e075c409b5fb9d3b573fefd205885c9129accd46e252",
+            "extract_dir": "aka-v0.2.0-aarch64-pc-windows-msvc"
+        }
+    },
+    "bin": "aka.exe",
+    "notes": "Run 'aka setup' once to hook aka into PowerShell.",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/zedforge/aka/releases/download/v$version/aka-v$version-x86_64-pc-windows-msvc.zip",
+                "extract_dir": "aka-v$version-x86_64-pc-windows-msvc"
+            },
+            "arm64": {
+                "url": "https://github.com/zedforge/aka/releases/download/v$version/aka-v$version-aarch64-pc-windows-msvc.zip",
+                "extract_dir": "aka-v$version-aarch64-pc-windows-msvc"
+            }
+        },
+        "hash": {
+            "url": "$url.sha256"
+        }
+    }
+}
